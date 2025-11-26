@@ -12,6 +12,7 @@ export PATH=$HOME/bin:$HOME/.local/bin:/usr/local/bin:$PATH
 export ZSH="$HOME/.oh-my-zsh"
 
 [ -f "$HOME/.zsh_paths" ] && source "$HOME/.zsh_paths"
+[ -f "$HOME/.aliases" ] && source "$HOME/.aliases"
 
 # Set name of the theme to load --- if set to "random", it will
 # load a random theme each time Oh My Zsh is loaded, in which case,
